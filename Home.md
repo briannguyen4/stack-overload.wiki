@@ -1,4 +1,4 @@
-Welcome to the Code Abundance wiki!
+Welcome to the Stack Overload wiki!
 
 ## Stack Overload Design Documents
 
