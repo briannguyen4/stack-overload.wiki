@@ -26,7 +26,7 @@ Stack Overload, a Stack Overflow clone, is a question and answer site where user
 * Votes affect a user's reputation
 
 ### 6. Search for Questions
-* Users can search for questions that contain the query in the title or body.
+* Users can search for questions by title, body, and tags.
 
 ### 7. Production README
 
