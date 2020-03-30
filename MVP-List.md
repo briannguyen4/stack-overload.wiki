@@ -23,6 +23,7 @@ Stack Overload, a Stack Overflow clone, is a question and answer site where user
 
 ### 5. Vote on Questions and Answers
 * Logged in users can upvote or downvote questions and answers
+* Users may only upvote or downvote once
 * Votes affect a user's reputation
 
 ### 6. Search for Questions
