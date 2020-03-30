@@ -1,6 +1,6 @@
 # Schema
 
-## Users
+## <code>users</code>
 | Column name                |Data type| Details                    |
 |----------------------------|---------|----------------------------|
 |<code>id</code>             | integer | not null, primary key      |
