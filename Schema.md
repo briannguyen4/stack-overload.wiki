@@ -1,9 +1,9 @@
-Schema
+# Schema
 
 **Users**
 |column name|data type|details|
 |-----------|---------|-------|
-|id         | integer | not null, primary key|
+|<code> id </code>          | integer | not null, primary key|
 |username   | string  | not null, indexed, unique|
 |email      | string  | not null, indexed, unique|
 |password_digest| string| not null|
