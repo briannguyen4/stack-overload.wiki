@@ -1,7 +1,7 @@
 # Schema
 
 ## Users
-|column name|data type|details|
+|Column name|Data type|Details|
 |-----------|---------|-------|
 |<code>id</code>          | integer | not null, primary key|
 |<code>username</code>    | string  | not null, indexed, unique|
