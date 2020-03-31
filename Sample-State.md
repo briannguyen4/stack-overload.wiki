@@ -12,8 +12,8 @@
         16: {
             id: 16,
             authorId: 24,
-            title: "What is an asynchronous function in Javascript?",
-            body: "Can anyone please explain what an asynchronous function is?",
+            title: "How do asynchronous functions behave in Javascript?",
+            body: "Can anyone please explain how asynchronous functions work?",
         }
     },
     answers: {
