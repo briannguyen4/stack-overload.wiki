@@ -26,7 +26,7 @@
 | Column name                |Data type    | Details                        |
 |----------------------------|-------------|--------------------------------|
 |<code>id</code>             | integer     | not null, primary key          |
-|<code>title</code>          | string      | not null                       |
+|<code>body</code>           | text        | not null                       |
 |<code>author_id</code>      | integer     | not null, indexed, foreign key |
 |<code>question_id</code>    | integer     | not null, indexed, foreign key |
 |<code>created_at</code>     | datetime    | not null                       |
