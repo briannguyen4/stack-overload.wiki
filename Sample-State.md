@@ -61,14 +61,14 @@
         id: 1,
         commenterId: 17,
         commentableId: 1,
-        commentableType: "QUESTION",
+        commentableType: "question",
         body: "This site is a very useful resource for all coders.",
       },
       13: {
         id: 13,
         commenterId: 24,
         commentableId: 12,
-        commentableType: "ANSWER",
+        commentableType: "answer",
         body: "That makes sense, thanks!",
       }
     },
