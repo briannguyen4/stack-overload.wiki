@@ -25,7 +25,7 @@
       },
       12: {
         id: 12,      
-        authorId: 33,
+        authorId: 17,
         questionId: 16,
         body: "Asynchronous functions are executed in a separate order from the rest of the code through an event loop",     
       }
