@@ -119,10 +119,10 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    blankQuestionTitle: ["Question must have a title"],
-    blankQuestionBody: ["Question must have a body"],
-    blankAnswerBody: ["Answer must have a body"],
-    blankCommentBody: ["Comment must have a body"],
+    blankQuestionTitle: ["Question title cannot be empty"],
+    blankQuestionBody: ["Question body cannot be empty"],
+    blankAnswerBody: ["Answer body cannot be empty"],
+    blankCommentBody: ["Comment body cannot be empty"],
   },
   session: { currentUserId: 4 }
 }
