@@ -9,11 +9,11 @@
 ### `users`
 + `GET /api/users` DIsplay all users
 + `GET /api/users/:id` User profiles 
-+ `POST /api/users` (#create) User signup page
++ `POST /api/users` User signup page
 
 ### `session`
-+ `POST /api/session` (session#create) User login
-+ `DELETE /api/session` (session#destroy) User logout
++ `POST /api/session` User login
++ `DELETE /api/session` User logout
 
 ### `questions`
 + `GET /api/questions` Display all questions
