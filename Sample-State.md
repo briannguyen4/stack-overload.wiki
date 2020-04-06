@@ -60,15 +60,13 @@
       1: {
         id: 1,
         commenterId: 17,
-        commentableId: 1,
-        commentableType: "question",
+        questionId: 1,
         body: "This site is a very useful resource for all coders.",
       },
       13: {
         id: 13,
         commenterId: 24,
-        commentableId: 12,
-        commentableType: "answer",
+        answerId: 12,
         body: "That makes sense, thanks!",
       }
     },
@@ -76,41 +74,20 @@
       2: {
         id: 2,
         voterId: 4,
-        votableId: 1,
-        votableType: "question",
+        questionId: 1,
         voteType: "up"
       },
       8: {
         id: 8,
         voterId: 24,
-        votableId: "1",
-        votableType: "question",
+        questionId: "1",
         voteType: "down",
       }
       9: {
         id: ,
         voterId: 24,
-        votableId: "12",
-        votableType: "answer",
+        answerId: "12",
         voteType: "up"
-      }
-    },
-    tags: {
-      1: {
-        id: 1,
-        name: "javascript"
-      },
-      2: {
-        id: 2,
-        name: "ruby"
-      },
-      3: {
-        id: 3,
-        name: "rails",      
-      },
-      4: {
-        id: 4,
-        name: "react"
       }
     }
   },
@@ -118,11 +95,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    blankQuestionTitle: ["Question title cannot be empty"],
-    blankQuestionBody: ["Question body cannot be empty"],
-    blankAnswerBody: ["Answer body cannot be empty"],
-    blankCommentBody: ["Comment body cannot be empty"],
+    question: ["Question title cannot be empty", "Question body cannot be empty"]
   },
   session: { currentUserId: 4 }
 }
