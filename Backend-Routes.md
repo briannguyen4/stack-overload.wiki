@@ -8,8 +8,8 @@
 
 ### `users`
 + `GET /api/users` DIsplay all users
-+ `GET /api/users/:id` User profiles 
-+ `POST /api/users` User signup page
++ `GET /api/users/:id` User profile page
++ `POST /api/users` User signup 
 
 ### `session`
 + `POST /api/session` User login
