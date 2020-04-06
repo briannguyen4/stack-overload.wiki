@@ -26,7 +26,6 @@
 + `POST /api/answer` Create an answer
 + `PATCH /api/answer/:id` Updating an answer
 + `DELETE /api/answer/:id` Deleting an answer
-  - Answers do not need to be read individually
 
 ### `comments`
 + `POST /api/comments` Creating a comment
