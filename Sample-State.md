@@ -70,27 +70,6 @@
         body: "That makes sense, thanks!",
       }
     },
-    votes: {
-      2: {
-        id: 2,
-        voterId: 4,
-        questionId: 1,
-        voteType: "up"
-      },
-      8: {
-        id: 8,
-        voterId: 24,
-        questionId: "1",
-        voteType: "down",
-      }
-      9: {
-        id: ,
-        voterId: 24,
-        answerId: "12",
-        voteType: "up"
-      }
-    }
-  },
   ui: {
     loading: true/false
   },
