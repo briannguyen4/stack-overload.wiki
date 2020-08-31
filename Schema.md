@@ -46,8 +46,8 @@
 | Column name                |Data type    | Details                        |
 |----------------------------|-------------|--------------------------------|
 |<code>id</code>             | integer     | not null, primary key          |
-|<code>vote_val</code>       | integer     | not null                       |
-|<code>voter_id</code>       | integer     | not null, foreign key          |
+|<code>value</code>          | integer     | not null                       |
+|<code>user_id</code>        | integer     | not null, foreign key          |
 |<code>question_id</code>    | integer     | not null, indexed             |
 |<code>answer_id</code>      | integer     | not null, indexed              |
 |<code>created_at</code>     | datetime    | not null                       |
