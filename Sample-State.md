@@ -34,7 +34,7 @@
       1: {
         id: 1,
         email: "icode@gmail.com",
-        displayName: "firstuser"
+        displayName: "firstuser",
         reputation: 22                 
       },
       4: {
@@ -76,6 +76,6 @@
   errors: {
     question: ["Question title cannot be empty", "Question body cannot be empty"]
   },
-  session: { currentUserId: 4 }
+  session: { id: 4 }
 }
 ```
